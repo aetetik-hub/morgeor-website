@@ -1,0 +1,299 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto&display=swap)');
+:root {
+  --blue-bg: #0B3C5D;
+  --beige-accent: #F1E2C4;
+  --light-blue: #9AD0EC;
+  --text-light: #FFFFFF;
+  --text-dark: #1D1D1D;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+body {
+  background-color: var(--blue-bg);
+  color: var(--text-light);
+  line-height: 1.6;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  gap: 1rem;
+  background-color: var(--blue-bg);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+header h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+  color: var(--beige-accent);
+  letter-spacing: 1px;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+nav a {
+  color: var(--text-light);
+  text-decoration: none;
+  margin: 0 0.5rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+nav a:hover,
+nav a:focus-visible {
+  color: var(--light-blue);
+  background-color: rgba(154, 208, 236, 0.1);
+  outline: none;
+}
+nav a:focus-visible {
+  box-shadow: 0 0 0 3px rgba(154, 208, 236, 0.35);
+}
+section {
+  padding: 4rem 2rem;
+}
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, rgba(11, 60, 93, 0.45) 0%, rgba(8, 44, 68, 0.45) 100%),
+    url('https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&w=1800&q=80') center 35%/cover no-repeat;
+  color: var(--text-light);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 60, 93, 0.15);
+}
+.hero * {
+  position: relative;
+}
+.hero h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.8rem;
+  color: var(--beige-accent);
+}
+.hero p {
+  margin: 1rem auto 2rem;
+  max-width: 32rem;
+  font-size: 1.15rem;
+}
+.hero a {
+  background-color: var(--beige-accent);
+  color: var(--text-dark);
+  padding: 0.9rem 2.2rem;
+  border-radius: 3px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+.card {
+  background-color: var(--beige-accent);
+  color: var(--text-dark);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card .content {
+  padding: 1rem;
+}
+.card .content h3 {
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 0.5rem;
+}
+.card a {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: var(--blue-bg);
+  text-decoration: none;
+  font-weight: 600;
+}
+footer {
+  background: linear-gradient(135deg, #082C44 0%, #0B3C5D 100%);
+  padding: 3rem 2rem;
+  text-align: center;
+  color: #AFCBE3;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(157, 208, 236, 0.2);
+}
+footer p {
+  margin-bottom: 2rem;
+}
+footer form {
+  margin-top: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(241, 226, 196, 0.1);
+}
+footer label {
+  color: var(--beige-accent);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  font-family: 'Poppins', sans-serif;
+}
+footer input[type="email"] {
+  padding: 0.85rem 1.4rem;
+  border: 1px solid rgba(241, 226, 196, 0.25);
+  border-radius: 999px;
+  min-width: 280px;
+  background: rgba(10, 25, 42, 0.9);
+  font-size: 0.95rem;
+  color: #F7F7F7;
+  letter-spacing: 0.03em;
+  transition: all 0.3s ease;
+  outline: none;
+  box-shadow: inset 0 0 0 1px rgba(241, 226, 196, 0.15), 0 10px 30px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(10px);
+}
+footer input[type="email"]:focus {
+  border-color: rgba(154, 208, 236, 0.9);
+  box-shadow: inset 0 0 0 1px rgba(154, 208, 236, 0.45), 0 10px 30px rgba(0, 0, 0, 0.22);
+  background: rgba(8, 20, 37, 0.95);
+}
+footer input[type="email"]::placeholder {
+  color: rgba(241, 226, 196, 0.65);
+  letter-spacing: 0.08em;
+}
+footer button {
+  padding: 0.75rem 2rem;
+  background: linear-gradient(135deg, var(--beige-accent) 0%, #E8D4A8 100%);
+  border: none;
+  color: var(--text-dark);
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+footer button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(241, 226, 196, 0.3);
+}
+footer button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+  section {
+    padding: 3rem 1.5rem;
+  }
+
+  .hero {
+    padding: 5rem 1.5rem;
+  }
+
+  .hero h2 {
+    font-size: 2.4rem;
+  }
+
+  .hero p {
+    max-width: 28rem;
+    font-size: 1.05rem;
+  }
+
+  .hero a {
+    padding: 1rem 2.4rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 680px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 5rem 1.25rem;
+    background-position: center 40%;
+  }
+
+  .hero h2 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    max-width: 22rem;
+  }
+
+  .hero a {
+    width: 100%;
+    max-width: 16rem;
+    margin: 0 auto;
+    display: inline-block;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .card {
+    border-radius: 10px;
+  }
+
+  footer {
+    padding: 2.5rem 1.5rem;
+  }
+
+  footer form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  footer label {
+    font-size: 0.95rem;
+  }
+
+  footer input[type="email"] {
+    width: 100%;
+    max-width: 22rem;
+    min-width: unset;
+  }
+
+  footer button {
+    width: 100%;
+    max-width: 22rem;
+  }
+}

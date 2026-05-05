@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DuoFeed by Morgeor - A dual compartment eco-friendly dog bowl for food and water.">
+  <title>DuoFeed | Morgeor Pet Design</title>
+  <meta property="og:title" content="DuoFeed | Morgeor Pet Design">
+  <meta property="og:description" content="DuoFeed by Morgeor - A dual compartment eco-friendly dog bowl for food and water.">
+  <meta property="og:type" content="product">
+  <meta property="og:image" content="https://picsum.photos/400/300?random=4">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DuoFeed | Morgeor">
+  <meta name="twitter:description" content="Dual purpose eco-friendly bowl for happy, fed pups.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .product-detail {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .product-image {
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .product-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .product-info h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 2rem;
+      color: var(--beige-accent);
+      margin-bottom: 0.5rem;
+    }
+    .product-info .price {
+      font-size: 1.5rem;
+      color: var(--light-blue);
+      margin-bottom: 1.5rem;
+      font-weight: 600;
+    }
+    .product-info p {
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+    .product-features {
+      margin-bottom: 2rem;
+    }
+    .product-features h3 {
+      font-family: 'Poppins', sans-serif;
+      color: var(--beige-accent);
+      margin-bottom: 1rem;
+    }
+    .product-features ul {
+      list-style: none;
+      padding: 0;
+    }
+    .product-features li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+    .product-features li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--light-blue);
+      font-weight: bold;
+    }
+    .add-to-cart {
+      background-color: var(--beige-accent);
+      color: var(--text-dark);
+      padding: 1rem 2rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      transition: opacity 0.3s ease;
+    }
+    .add-to-cart:hover {
+      opacity: 0.9;
+    }
+    @media (max-width: 768px) {
+      .product-detail {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Morgeor</h1>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+<main>
+<section class="product-detail">
+  <div class="product-image">
+    <img src="https://picsum.photos/400/500?random=4" alt="DuoFeed dual compartment dog bowl">
+  </div>
+  <div class="product-info">
+    <h2>DuoFeed</h2>
+    <p class="price">$49.99</p>
+    
+    <p>DuoFeed combines convenience with design. Two separate compartments mean food and water stay fresh and your pup stays happy with organized mealtime.</p>
+    
+    <div class="product-features">
+      <h3>Features</h3>
+      <ul>
+        <li>Dual compartment design</li>
+        <li>Eco-friendly recycled materials</li>
+        <li>Separate food and water sections</li>
+        <li>Easy to clean and maintain</li>
+        <li>Vet-approved design</li>
+      </ul>
+    </div>
+    
+    <div class="product-features">
+      <h3>Specifications</h3>
+      <ul>
+        <li>Overall Diameter: 8 inches</li>
+        <li>Each compartment: 1.5 cups</li>
+        <li>Total capacity: 3 cups</li>
+        <li>Weight: 1 lb</li>
+        <li>Color: Sage Green</li>
+      </ul>
+    </div>
+
+    <button class="add-to-cart">Add to Cart</button>
+    <p style="margin-top: 1.5rem; font-size: 0.9rem;"><a href="shop.html" style="color: var(--light-blue); text-decoration: none;">← Back to Shop</a></p>
+  </div>
+</section>
+</main>
+<footer>
+  <p>© 2026 Morgeor — Designed with ❤️ for pets and their humans.</p>
+  <form><label for="newsletter-email">Join our pack:</label><input id="newsletter-email" type="email" placeholder="Enter Your Mail"><button>Subscribe</button></form>
+</footer>
+</body>
+</html>
