@@ -207,8 +207,6 @@ footer button:active {
   transform: translateY(0);
 }
 
-<<<<<<< HEAD
-=======
 main form.contact-form {
   max-width: 620px;
   margin: 2rem auto 0;
@@ -278,7 +276,6 @@ main form.contact-form button:active {
   transform: translateY(0);
 }
 
->>>>>>> 0b37314 (Update contact form styling to match newsletter)
 @media (max-width: 900px) {
   section {
     padding: 3rem 1.5rem;
